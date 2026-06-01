@@ -1,0 +1,65 @@
+{
+  "skill_name": "humanizer",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Humanize this text: 'In the ever-evolving landscape of artificial intelligence, it is crucial to understand the transformative implications of these cutting-edge technologies. Leveraging AI capabilities can empower businesses to streamline their operations and unlock unprecedented value.'",
+      "expected_output": "Should identify multiple AI patterns: 'ever-evolving landscape' (inflated symbolism), 'crucial' (AI vocabulary word), 'transformative implications' (buzzword), 'cutting-edge technologies' (buzzword), 'Leveraging' (AI vocabulary), 'empower' (AI vocabulary), 'streamline' (AI vocabulary), 'unlock unprecedented value' (vague superlative). Should rewrite to be specific, direct, and human. Final text should have personality — not just remove bad patterns but add a voice. Should not use em dashes in the rewrite.",
+      "assertions": [
+        "Identifies at least 5 AI writing patterns in the text",
+        "Flags 'ever-evolving landscape' as inflated symbolism",
+        "Flags AI vocabulary words: leveraging, empower, streamline, unlock",
+        "Rewrites to be specific and direct",
+        "Rewrite has actual personality and voice",
+        "No em dashes in the rewrite",
+        "Performs final anti-AI pass check"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Make this LinkedIn post sound human: 'I'm thrilled to share that I've just completed an incredible journey of growth and learning! This experience has been truly transformative, allowing me to develop key skills and forge meaningful connections. I'm grateful for this amazing opportunity and excited to leverage these insights going forward!'",
+      "expected_output": "Should identify: 'thrilled' (AI word), 'incredible journey' (inflated), 'truly transformative' (buzzword), 'develop key skills' (vague), 'forge meaningful connections' (AI pattern), 'grateful for this amazing opportunity' (filler/sycophantic pattern), 'leverage these insights' (AI vocabulary), 'going forward' (AI phrase). Should rewrite with specificity — what was the actual experience? What actual skills? What will actually change? Should inject first-person honesty and specific detail.",
+      "assertions": [
+        "Flags 'thrilled', 'incredible', 'truly transformative' as AI words",
+        "Flags 'going forward' as AI cliche phrase",
+        "Flags 'leverage these insights' as AI vocabulary",
+        "Asks for or infers specific details to replace vague claims",
+        "Rewrite uses specific details not generic growth language",
+        "Has genuine first-person voice with personality",
+        "No em dashes in rewrite"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "This was written by a human but feels stiff. Make it more natural: 'We offer comprehensive solutions tailored to your unique business needs. Our team of experts delivers high-quality results that drive measurable outcomes for clients across various industries.'",
+      "expected_output": "Should identify corporate stiffness patterns even without obvious AI tells: 'comprehensive solutions' (vague), 'tailored to your unique needs' (cliche), 'team of experts' (generic), 'high-quality results' (means nothing), 'measurable outcomes' (corporate jargon), 'various industries' (vague). Should ask what the company actually does and who they serve, or rewrite with placeholder specifics. Should inject directness and specificity. Should vary sentence rhythm.",
+      "assertions": [
+        "Identifies corporate jargon patterns",
+        "Flags 'comprehensive solutions', 'tailored to unique needs' as cliches",
+        "Flags 'measurable outcomes' as corporate jargon",
+        "Rewrites with more specific and direct language",
+        "Varies sentence length and rhythm",
+        "Either asks for specifics or uses concrete placeholders",
+        "Result sounds like a real person wrote it"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_4",
+      "prompt": "Clean up this caption for a business owner's Instagram post: 'Embarking on the entrepreneurial journey is both challenging and rewarding. It requires dedication, resilience, and a growth mindset. Remember: every setback is a setup for a comeback! 💪 #entrepreneur #mindset #hustle'",
+      "expected_output": "Should flag: 'embarking on the entrepreneurial journey' (cliche), 'challenging and rewarding' (rule of three / generic), 'dedication, resilience, and a growth mindset' (three-word AI list pattern), 'every setback is a setup for a comeback' (motivational cliche). Should note that motivational platitudes without personal specifics are the most obvious form of AI/low-effort content. Should rewrite with actual story, specific moment, or genuine opinion — not generic inspiration.",
+      "assertions": [
+        "Flags 'entrepreneurial journey' as inflated cliche",
+        "Flags the three-item list as AI pattern",
+        "Flags motivational cliche ('setback is a setup for a comeback')",
+        "Identifies lack of specific personal detail as root problem",
+        "Rewrite either adds a specific story/moment or prompts for one",
+        "Rewrite has genuine voice not generic inspiration",
+        "Does not add more hashtags or emojis unnecessarily"
+      ],
+      "files": []
+    }
+  ]
+}
