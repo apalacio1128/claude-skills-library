@@ -1,0 +1,77 @@
+{
+  "skill_name": "ads-meta",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my Meta Ads. I run Facebook and Instagram ads for an e-commerce brand selling $80 skincare products. Monthly spend: $8K. My ROAS dropped from 3.5 to 2.1 over the last 30 days. No CAPI setup.",
+      "expected_output": "Should collect context and apply e-commerce benchmarks. Should immediately flag CAPI as critical issue — post-iOS 14.5, missing CAPI causes 30-40% data loss. Should flag ROAS drop as likely related to creative fatigue or data loss. Should evaluate all 46 checks across Pixel/CAPI, Creative, Account Structure, and Audience. Should produce Meta Ads Health Score. Should prioritize CAPI setup as top Quick Win.",
+      "assertions": [
+        "Flags missing CAPI as critical issue",
+        "References 30-40% data loss from missing CAPI",
+        "Diagnoses ROAS drop as potentially data-loss related",
+        "Evaluates creative fatigue (CTR drop pattern)",
+        "Produces Meta Ads Health Score (0-100)",
+        "Prioritizes CAPI setup as top action",
+        "Applies e-commerce benchmarks not generic ones"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "My Facebook ads frequency is at 6.2 for my prospecting campaigns. Is that bad?",
+      "expected_output": "Should confirm this is a problem. Per audit criteria, prospecting frequency should be <3.0 (WARNING 3-5, FAIL >5). Frequency of 6.2 = FAIL. Should explain ad fatigue mechanism. Should provide specific fixes: audience expansion, creative refresh, Advantage+ audience testing, campaign pause/reset. Should not just say 'yes it's bad' without actionable recommendations.",
+      "assertions": [
+        "Confirms 6.2 is a FAIL (threshold is >5 for prospecting)",
+        "References correct benchmarks (<3.0 ideal, >5 = fail)",
+        "Explains ad fatigue mechanism",
+        "Provides at least 3 specific remediation steps",
+        "Mentions creative refresh as a solution",
+        "Mentions audience expansion or Advantage+ audience"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Should I use CBO or ABO for my Meta campaigns? I have a $200/day budget across 4 ad sets.",
+      "expected_output": "Should explain CBO vs ABO tradeoffs. For $200/day across 4 ad sets = $50/day per ad set — should lean toward CBO to let Meta optimize allocation. Should reference the learning phase requirement (budget per ad set needs to be ≥5x target CPA). Should ask for target CPA to give specific recommendation. Should mention Advantage+ Shopping for e-commerce if applicable.",
+      "assertions": [
+        "Explains CBO vs ABO tradeoffs clearly",
+        "Notes $50/day per ad set may be below learning phase threshold",
+        "Applies the ≥5x target CPA rule for budget per ad set",
+        "Asks for target CPA to give specific recommendation",
+        "Leans toward CBO recommendation for this scenario",
+        "Mentions Advantage+ Shopping if e-commerce context"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_4",
+      "prompt": "Review my Meta ad copy: 'Introducing our REVOLUTIONARY new skincare formula! 🔥 Get AMAZING results in just 7 days!! Click here to BUY NOW and transform your skin forever!!!'",
+      "expected_output": "Should apply creative quality standards. Should flag: ALL CAPS (policy risk), excessive exclamation marks, overuse of emojis, superlative claims ('revolutionary', 'amazing', 'forever') that Meta may restrict, 'BUY NOW' is weak CTA. Should also note copy exceeds recommended 125 chars for primary text. Should provide a rewritten version following best practices: headline under 40 chars, primary text under 125 chars, benefit-led not hype-led.",
+      "assertions": [
+        "Flags ALL CAPS as policy and quality issue",
+        "Flags excessive exclamation marks",
+        "Flags unsubstantiated superlatives as policy risk",
+        "Notes character count issues (headline under 40, primary under 125)",
+        "Identifies 'BUY NOW' as weak high-friction CTA",
+        "Provides rewritten version following Meta best practices",
+        "Rewrite is benefit-led not hype-led"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_5",
+      "prompt": "What's Advantage+ Shopping and should I use it for my Shopify store?",
+      "expected_output": "Should explain Advantage+ Shopping Campaigns (ASC) as Meta's AI-driven campaign type for e-commerce. Should explain that ASC automates audience targeting, placements, and creative combinations. Should recommend it for e-commerce stores with sufficient purchase data (at least 30-50 purchases/month for meaningful optimization). Should note it works best alongside traditional prospecting/retargeting, not as a complete replacement. Should mention the 30-day evaluation window.",
+      "assertions": [
+        "Explains what Advantage+ Shopping Campaigns are",
+        "Notes it automates audience, placement, and creative",
+        "Recommends minimum purchase data threshold (30-50/month)",
+        "Recommends ASC alongside traditional campaigns, not replacing them",
+        "Mentions 30-day evaluation window",
+        "Gives clear yes/no recommendation with conditions"
+      ],
+      "files": []
+    }
+  ]
+}

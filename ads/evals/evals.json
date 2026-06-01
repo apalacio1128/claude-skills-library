@@ -1,0 +1,76 @@
+{
+  "skill_name": "ads",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my Google and Meta ads. I run a local landscaping company in South Florida, spend $3K/month total ($2K Google, $1K Meta), and my goal is more residential leads. Current ROAS is 2.1.",
+      "expected_output": "Should collect context (industry: local service, spend breakdown, goal: leads). Should identify this as a multi-platform audit and run both Google and Meta analysis. Should apply local service benchmarks from references/benchmarks.md. Should flag ROAS of 2.1 as low for local service. Should produce a unified Ads Health Score with platform breakdowns. Should prioritize Quick Wins appropriate for $3K/month budget level.",
+      "assertions": [
+        "Collects industry, spend, and goal context before auditing",
+        "Applies local service industry benchmarks",
+        "Runs both Google and Meta analysis",
+        "Flags ROAS of 2.1 as below benchmark for local service",
+        "Produces unified Ads Health Score (0-100)",
+        "Prioritizes Quick Wins appropriate for small budget",
+        "Generates actionable recommendations not just observations"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Create a full ad campaign for my AI automation consulting business. We help mid-size companies automate repetitive workflows. Average deal is $5K. Target audience: operations managers and business owners at 50-500 person companies.",
+      "expected_output": "Should invoke /ads create flow: check for brand-profile.json or run /ads dna first. Should produce campaign-brief.md with campaign concepts, ad copy briefs, targeting recommendations, and platform selection rationale. Should recommend LinkedIn and Google Search as primary channels for B2B at $5K ACV. Copy should be benefit-driven, not feature-driven. Should include multiple ad variations per concept.",
+      "assertions": [
+        "Checks for brand-profile.json or prompts /ads dna first",
+        "Produces campaign-brief.md output",
+        "Recommends appropriate B2B channels (LinkedIn, Google Search)",
+        "Ad copy is benefit-driven not feature-driven",
+        "Includes multiple variations per concept",
+        "Targeting recommendations match operations manager / business owner persona",
+        "Budget recommendations appropriate for $5K ACV"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "My ads aren't converting. I'm spending $500/month on Google Ads for my SaaS product and getting clicks but no signups. What should I audit first?",
+      "expected_output": "Should recognize this as a conversion issue not necessarily a traffic issue. Should diagnose in priority order: conversion tracking (is it even firing?), landing page quality (/ads landing), then account structure. Should not immediately recommend increasing budget. Should provide a structured diagnostic checklist. Should ask for access to Search Terms Report and conversion data.",
+      "assertions": [
+        "Prioritizes conversion tracking diagnosis first",
+        "References landing page quality as a factor",
+        "Does not recommend increasing budget as first fix",
+        "Provides structured diagnostic checklist",
+        "Asks for Search Terms Report and conversion data",
+        "Appropriate for $500/month SaaS budget level"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_4",
+      "prompt": "What platforms should I advertise on? I sell a $297 online course on TikTok content creation. My organic TikTok has 20K followers.",
+      "expected_output": "Should use /ads plan info-products flow. Should strongly recommend TikTok Ads as primary given existing organic presence and product alignment. Should explain lookalike audiences from organic followers. Should include Meta as secondary. Should provide realistic CAC expectations for $297 course. Should warn against LinkedIn for this use case. Should produce a prioritized platform recommendation with rationale.",
+      "assertions": [
+        "Recommends TikTok Ads as primary channel given organic presence",
+        "Explains lookalike audience strategy from organic followers",
+        "Includes Meta as secondary recommendation",
+        "Provides CAC expectations for $297 price point",
+        "Warns against inappropriate channels (LinkedIn)",
+        "Applies info-products industry benchmarks"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_5",
+      "prompt": "Extract the brand DNA from my website and create ad concepts.",
+      "expected_output": "Should recognize this as the /ads dna then /ads create sequential workflow. Should ask for the website URL for dna extraction. Should explain it will write brand-profile.json first, then generate campaign-brief.md. Should not skip the dna step and go straight to generic ad concepts.",
+      "assertions": [
+        "Asks for website URL before proceeding",
+        "Explains the sequential dna → create workflow",
+        "Plans to write brand-profile.json output",
+        "Plans to generate campaign-brief.md after dna extraction",
+        "Does not generate generic ad concepts without brand context"
+      ],
+      "files": []
+    }
+  ]
+}

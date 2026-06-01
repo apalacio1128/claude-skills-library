@@ -1,0 +1,49 @@
+{
+  "skill_name": "twitter-algorithm-optimizer",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Optimize this tweet for the Twitter/X algorithm: 'Check out my new blog post about AI automation for small businesses. Link in bio.'",
+      "expected_output": "Should identify multiple algorithm-suppressing elements: external link in tweet body (Twitter suppresses link tweets), vague 'check out' CTA, 'link in bio' signals low-effort content. Should rewrite removing the link from the body (put in reply instead), making the tweet standalone valuable, adding a hook that drives replies or retweets. Should explain that Twitter rewards engagement signals (replies, retweets, bookmarks) not clicks. Should provide 2-3 optimized versions.",
+      "assertions": [
+        "Flags external link in tweet body as algorithm-suppressing",
+        "Recommends moving link to reply",
+        "Identifies 'check out' and 'link in bio' as low-effort signals",
+        "Rewrites tweet to be standalone valuable",
+        "Optimizes for engagement signals (replies, retweets, bookmarks)",
+        "Provides 2-3 optimized versions",
+        "Explains the algorithm rationale"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "What time should I post on Twitter/X for maximum reach? I target US business professionals.",
+      "expected_output": "Should provide data-backed posting time recommendations for US business professionals: weekdays 7-9am EST (morning scroll), 12-1pm EST (lunch), 5-7pm EST (commute/end of day). Should note that Twitter is somewhat 24/7 due to global audience but US business professionals peak at these times. Should recommend posting consistently at the same times to train follower behavior. Should note that quality and engagement rate matter more than perfect timing.",
+      "assertions": [
+        "Provides specific time windows with timezone",
+        "Recommends 7-9am EST morning window",
+        "Recommends lunch and end-of-day windows",
+        "Notes consistency matters more than perfect timing",
+        "Notes quality and engagement rate outweigh timing",
+        "Tailored to US business professional audience"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "My tweets get impressions but no engagement. What's wrong?",
+      "expected_output": "Should diagnose high impressions + low engagement. Root causes: tweets are too broadcast (statements not conversations), no clear engagement hook at end, content doesn't inspire a reaction (agree/disagree/share), too polished or corporate-sounding, posting about topics followers don't care about. Should provide fixes: end every tweet with a question or invite debate, take a stronger opinion stance, write shorter punchier tweets, reply to others before tweeting your own. Should note Twitter rewards accounts that generate replies.",
+      "assertions": [
+        "Diagnoses broadcast vs conversational content as root cause",
+        "Identifies missing engagement hook",
+        "Identifies overly polished/corporate tone",
+        "Recommends ending tweets with questions or debate invitations",
+        "Recommends taking stronger opinion stances",
+        "Notes Twitter algorithm rewards reply generation",
+        "Recommends engaging with others before broadcasting"
+      ],
+      "files": []
+    }
+  ]
+}

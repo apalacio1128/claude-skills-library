@@ -1,0 +1,50 @@
+{
+  "skill_name": "remotion",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Create a Remotion video composition for a TikTok about '5 tasks you should automate in your business'. It should be 60 seconds, vertical (9:16), with a sci-fi dashboard aesthetic.",
+      "expected_output": "Should produce a Remotion composition following the mandatory visual style guide: 3D blocks, no thin lines, sci-fi dashboard, dark background with neon/bright accent colors. Should be structured as: hook slide (0-3s), 5 content slides (10-12s each), CTA slide (3-5s). Should use proper Remotion APIs (useCurrentFrame, interpolate, spring). Should specify 30fps, 1080x1920 for TikTok vertical. Should include text animations, not static slides. Should reference feedback_remotion_video_style.md style guide.",
+      "assertions": [
+        "Uses correct TikTok vertical dimensions (1080x1920)",
+        "Sets 30fps",
+        "Follows 3D blocks sci-fi dashboard visual style",
+        "No thin lines in the design",
+        "Structure includes hook, content slides, CTA",
+        "Uses Remotion APIs (useCurrentFrame, interpolate, spring)",
+        "Includes text animations not static slides",
+        "Total duration ~60 seconds (1800 frames at 30fps)"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "The text in my Remotion video is appearing too abruptly. How do I animate it smoothly?",
+      "expected_output": "Should recommend using spring() for natural motion (not linear interpolation). Should show code example: spring({ frame, fps, config: { damping: 200 } }) for text entrance. Should explain interpolate() for opacity fades. Should recommend combining translateY + opacity for a slide-up-fade-in effect. Should provide a reusable TextEntrance component pattern. Should reference Remotion's spring physics parameters (mass, damping, stiffness).",
+      "assertions": [
+        "Recommends spring() over linear interpolation for text",
+        "Shows spring() code example with config parameters",
+        "Shows interpolate() for opacity",
+        "Combines translateY + opacity for slide-up-fade-in",
+        "Provides a reusable component pattern",
+        "References spring physics parameters (damping, stiffness, mass)"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "How do I render my Remotion video to an MP4 file for upload to TikTok?",
+      "expected_output": "Should provide the render command: npx remotion render <composition-id> out/video.mp4. Should include recommended flags for TikTok: --codec h264, correct resolution (1080x1920), --crf 18 for quality. Should note that Remotion uses ffmpeg under the hood. Should mention the --frames flag for rendering specific sections during development. Should note TikTok file size limits and recommend checking output before upload. Should mention using --log verbose if render fails.",
+      "assertions": [
+        "Provides correct npx remotion render command",
+        "Includes --codec h264 for TikTok compatibility",
+        "References correct TikTok resolution (1080x1920)",
+        "Mentions --crf flag for quality control",
+        "Notes ffmpeg dependency",
+        "Mentions --frames flag for development testing",
+        "Mentions --log verbose for debugging"
+      ],
+      "files": []
+    }
+  ]
+}

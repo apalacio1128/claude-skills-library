@@ -1,0 +1,76 @@
+{
+  "skill_name": "social-media-carousel",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Create an Instagram carousel about 5 common mistakes people make with AI prompts. Target: small business owners who want to use ChatGPT but feel intimidated.",
+      "expected_output": "Should produce a 7-slide carousel following the framework: Slide 1 = Hook (bold claim/number), Slides 2-6 = one mistake per slide with explanation, Slide 7 = CTA. Should use 1080x1350 (4:5) for Instagram. Hook slide should stop the scroll — bold claim like '5 AI prompt mistakes killing your results'. Each value slide should have one clear point with minimal text. CTA slide should drive follow/save. Should include HTML output for infsh app run or describe the visual layout.",
+      "assertions": [
+        "Produces 7-slide structure (Hook, Context/Intro, 5 value slides, CTA)",
+        "Recommends 1080x1350 (4:5) for Instagram",
+        "Hook slide uses bold claim or number format",
+        "Each value slide covers exactly one mistake",
+        "Minimal text per slide (readable at a glance)",
+        "CTA slide drives a specific action (follow/save)",
+        "Includes visual layout description or HTML"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "What's the best hook slide for a LinkedIn carousel targeting sales managers?",
+      "expected_output": "Should apply LinkedIn-specific guidance. For LinkedIn audience (professional, B2B), hook types that work: bold claim backed by data, contrarian statement, number + specific promise. Should NOT recommend casual TikTok-style hooks. Should provide 3-5 hook slide examples tailored to sales managers. Should specify 1080x1080 or 1080x1350 format. Should note that LinkedIn hooks need immediate professional credibility signal.",
+      "assertions": [
+        "Adapts hook style for LinkedIn professional audience",
+        "Provides 3-5 specific hook examples for sales managers",
+        "Uses data-backed or contrarian hook formats",
+        "Avoids overly casual TikTok-style hooks",
+        "Specifies correct LinkedIn dimensions (1080x1080 or 1080x1350)",
+        "Notes professional credibility signal importance"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Generate the HTML for a carousel slide with this content: 'Mistake #3: Writing prompts that are too vague' with a dark blue background and white text.",
+      "expected_output": "Should produce valid HTML for infsh app run using the infsh/html-to-image tool. HTML should be 1080x1080px (or 1080x1350 for 4:5). Should use dark blue background (#0f172a or similar), white text, clean typography. Should include a slide number indicator. Text should be large enough to read as an image. Should include the full infsh command to render it.",
+      "assertions": [
+        "Produces valid HTML for the carousel slide",
+        "Sets correct dimensions (1080x1080 or 1080x1350)",
+        "Uses dark blue background as requested",
+        "Text is large and readable",
+        "Includes slide number indicator",
+        "Provides full infsh CLI command to render",
+        "HTML is self-contained (inline styles)"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_4",
+      "prompt": "How many slides should my Twitter/X carousel have and what size should the images be?",
+      "expected_output": "Should apply platform specs: Twitter/X supports up to 4 images, 1080x1080 (1:1) or 1080x608 (16:9). Should recommend 4 slides maximum for Twitter since it limits to 4 images. Should advise that the hook must be even stronger on Twitter since users can see the first image without clicking. Should note that Twitter carousels have lower organic reach than Instagram/LinkedIn carousels.",
+      "assertions": [
+        "States Twitter/X max is 4 slides",
+        "States correct dimensions: 1080x1080 (1:1) or 16:9",
+        "Recommends using all 4 slides to maximize content",
+        "Notes hook must be stronger on Twitter",
+        "Mentions lower organic reach on Twitter vs other platforms"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_5",
+      "prompt": "My carousel gets views but nobody saves or shares it. What's wrong?",
+      "expected_output": "Should diagnose low save/share rate. Common causes: weak CTA slide (no explicit ask to save), content not educational/reference-worthy enough to save, too promotional rather than value-first, hook promises more than content delivers. Should provide specific fixes: explicit 'Save this for later' CTA, ensure each slide has standalone value, make slides educational not just promotional. Should reference that saves indicate content worth bookmarking.",
+      "assertions": [
+        "Identifies weak or missing CTA as likely cause",
+        "Notes saves signal reference-worthy educational content",
+        "Identifies overly promotional content as a cause",
+        "Recommends explicit 'Save this for later' CTA",
+        "Recommends each slide having standalone value",
+        "Provides 3+ specific actionable fixes"
+      ],
+      "files": []
+    }
+  ]
+}

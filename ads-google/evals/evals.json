@@ -1,0 +1,78 @@
+{
+  "skill_name": "ads-google",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my Google Ads. I run search campaigns for a landscaping business in South Florida. $4K/month budget. Getting 45 leads/month at $89 CPA. Using broad match keywords with no Smart Bidding.",
+      "expected_output": "Should apply local service benchmarks. Should immediately flag broad match without Smart Bidding as critical issue — broad match alone without Smart Bidding wastes spend on irrelevant queries. Should evaluate 74 checks across conversion tracking, wasted spend, account structure, keywords, and settings. Should recommend Smart Bidding setup. Should check for Enhanced Conversions. Should produce Google Ads Health Score.",
+      "assertions": [
+        "Flags broad match without Smart Bidding as critical issue",
+        "References the rule: Broad Match only with Smart Bidding",
+        "Evaluates conversion tracking health",
+        "Applies local service industry benchmarks",
+        "Produces Google Ads Health Score (0-100)",
+        "Recommends Smart Bidding (Target CPA or Target ROAS)",
+        "Recommends Search Terms Report review for negative keyword mining"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Give me negative keywords for my Google Ads campaign for a commercial cleaning company.",
+      "expected_output": "Should NOT generate a generic list of guessed negatives. Should follow the Negative Keyword Rules: source negatives from actual Search Terms Report, not guesses. Should ask for the Search Terms Report. Should explain the match type rules: default to Exact Match for specific irrelevant queries, Phrase Match for intent patterns. Should warn against Broad Match negatives. Should mention organizing into themed shared lists (Informational, Job-seeker, Free-intent).",
+      "assertions": [
+        "Asks for Search Terms Report before generating negatives",
+        "Warns against generating guessed negatives",
+        "Recommends Exact Match as default negative match type",
+        "Warns against Broad Match negatives",
+        "Mentions Shared Negative Lists at account level",
+        "References themed lists (Informational, Job-seeker, Free-intent, Competitor)",
+        "Warns against over-blocking converting queries"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "My Performance Max campaign is spending 80% of my total budget but I don't know if it's working. Should I pause it?",
+      "expected_output": "Should not recommend pausing without proper diagnosis. Should explain PMax asset group structure and signals. Should ask for conversion data and Search Insights report. Should explain PMax evaluation criteria: enough conversion data (15+ conversions/month for Smart Bidding), appropriate asset quality, audience signals set correctly. Should explain how to evaluate PMax vs Search performance. Should provide structured diagnostic steps before any budget decision.",
+      "assertions": [
+        "Does not recommend pausing without diagnosis",
+        "Asks for conversion data and PMax insights",
+        "References 15+ conversions/month threshold for Smart Bidding",
+        "Explains PMax asset group structure",
+        "Explains audience signals importance",
+        "Provides structured diagnostic steps",
+        "Gives criteria for when PMax should vs should not get budget"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_4",
+      "prompt": "What bid strategy should I use? I have 8 conversions per month and I'm just starting out on Google Ads.",
+      "expected_output": "Should apply Smart Bidding requirements. 8 conversions/month is below the 15+ conversions needed for Target CPA or Target ROAS to optimize effectively. Should recommend starting with Maximize Conversions (no target) to build conversion history, then transitioning to Target CPA once 15+ conversions/month is reached. Should explain the learning phase. Should warn against setting a Target CPA too low on a new account.",
+      "assertions": [
+        "Notes 8 conversions/month is below Smart Bidding threshold",
+        "References 15+ conversions/month requirement",
+        "Recommends Maximize Conversions as starting strategy",
+        "Explains transition path to Target CPA once data builds",
+        "Warns against Target CPA too low on new account",
+        "Explains learning phase implications"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_5",
+      "prompt": "Should I separate my brand and non-brand keywords into different campaigns?",
+      "expected_output": "Should recommend yes — brand/non-brand separation is a best practice listed under Wasted Spend checks. Should explain why: brand keywords have very different CPC, conversion rate, and ROAS than non-brand; mixing them pollutes bidding signals; Smart Bidding can't optimize effectively if brand inflates conversion rates. Should provide implementation guidance: separate campaigns, consider brand exclusion lists, different budgets for each.",
+      "assertions": [
+        "Recommends brand/non-brand separation",
+        "Explains why: different CPC, CVR, and ROAS profiles",
+        "Notes brand mixing pollutes Smart Bidding signals",
+        "Provides implementation guidance",
+        "Mentions different budget allocations",
+        "Mentions brand exclusion lists for non-brand campaigns"
+      ],
+      "files": []
+    }
+  ]
+}

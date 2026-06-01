@@ -1,0 +1,49 @@
+{
+  "skill_name": "lead-magnets",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "What lead magnet should I create for my AI automation consulting business? Target: small business owners who want to automate but don't know where to start.",
+      "expected_output": "Should recommend a lead magnet that demonstrates expertise and delivers immediate value. Best fits: 'AI Automation Audit Checklist' (instant value, shows methodology), 'Top 10 Tasks to Automate in [Industry]' (specific, actionable), or free 'Automation ROI Calculator' (tool-based, high perceived value). Should explain why generic ebooks don't work (too much friction, low perceived value). Should recommend PDF or interactive tool over video course for cold traffic. Should include opt-in page copy recommendations.",
+      "assertions": [
+        "Recommends specific lead magnet types appropriate for consulting",
+        "Explains why generic ebooks underperform",
+        "Recommends checklist or tool-based formats for high conversion",
+        "Ties lead magnet to target audience pain point (not knowing where to start)",
+        "Includes opt-in page copy recommendations",
+        "Recommends PDF or interactive tool over high-friction formats"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "My lead magnet gets downloaded but people don't buy. How do I fix the follow-up?",
+      "expected_output": "Should diagnose the gap between lead magnet downloads and purchases. Root causes: lead magnet attracts the wrong audience (freebie-seekers not buyers), no follow-up sequence (or generic one), lead magnet doesn't bridge to the paid offer, too much time between opt-in and offer. Should recommend: lead magnet to offer alignment audit, a 5-7 email follow-up sequence that bridges free content to paid solution, lead scoring, and a direct offer email within 3 days of opt-in.",
+      "assertions": [
+        "Diagnoses possible wrong audience (freebie-seekers)",
+        "Identifies missing or weak follow-up sequence",
+        "Identifies lead magnet to offer alignment gap",
+        "Recommends 5-7 email bridge sequence",
+        "Recommends direct offer email within 3 days",
+        "Mentions lead scoring or qualification",
+        "References email-sequence skill for the follow-up build"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Create an opt-in page for my free guide: '7 Ways Landscaping Companies Are Using AI to Win More Jobs'.",
+      "expected_output": "Should produce a high-converting opt-in page with: headline that mirrors the guide promise, subheadline that adds specificity, 3-5 bullet points of what they'll learn (not just 'you'll learn about AI'), form with 2-3 fields max (name + email), CTA button that says what they get ('Send Me the Free Guide' not 'Submit'), trust signal (no spam guarantee). Should be short — opt-in pages should not scroll more than 2 screens. Should apply copywriting principles.",
+      "assertions": [
+        "Produces headline that mirrors guide promise",
+        "Includes 3-5 specific benefit bullets",
+        "Recommends 2-3 form fields maximum",
+        "CTA button says what they get (not 'Submit')",
+        "Includes no-spam trust signal",
+        "Keeps page short (no excessive scrolling)",
+        "Applies copywriting principles throughout"
+      ],
+      "files": []
+    }
+  ]
+}

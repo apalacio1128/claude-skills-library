@@ -1,0 +1,36 @@
+{
+  "skill_name": "ads-create",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Create ad campaign concepts for my landscaping company. We offer lawn mowing, tree trimming, and landscape design in South Florida. Target: homeowners in Broward and Palm Beach counties.",
+      "expected_output": "Should check for brand-profile.json first. If not found, should either prompt /ads dna or proceed with stated context. Should produce campaign-brief.md with: 3+ campaign concepts (seasonal, transformation/before-after, trust/reputation), ad copy briefs for each concept, targeting recommendations, platform mix (Google Search primary + Meta retargeting), creative direction notes. Each concept should have a clear angle and 2-3 ad variations. Should be saved as campaign-brief.md.",
+      "assertions": [
+        "Checks for brand-profile.json",
+        "Produces 3+ distinct campaign concepts",
+        "Each concept has a clear differentiating angle",
+        "Includes ad copy briefs for each concept",
+        "Includes 2-3 variations per concept",
+        "Recommends platform mix (Google + Meta)",
+        "Includes creative direction notes",
+        "Output is saved as campaign-brief.md"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "I have brand-profile.json already. Create campaign concepts for Black Friday for my e-commerce store selling fitness equipment.",
+      "expected_output": "Should read brand-profile.json before generating concepts. Should create Black Friday-specific campaign concepts: countdown urgency campaign, bundle/deal campaigns, email + ads retargeting combo. Should apply seasonal context (Black Friday = high competition, higher CPCs, need strong offers). Should recommend starting ads 1-2 weeks before Black Friday to build retargeting audiences. Should include specific offer recommendations (% off, bundle deals, free shipping). Should output campaign-brief.md.",
+      "assertions": [
+        "Reads brand-profile.json before generating",
+        "Applies Black Friday seasonal context",
+        "Includes countdown urgency concept",
+        "Recommends starting 1-2 weeks early for audience building",
+        "Includes specific offer mechanics (% off, bundles)",
+        "Notes higher CPCs and competition during Black Friday",
+        "Outputs campaign-brief.md"
+      ],
+      "files": []
+    }
+  ]
+}

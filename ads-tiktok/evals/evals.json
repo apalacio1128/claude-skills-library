@@ -1,0 +1,49 @@
+{
+  "skill_name": "ads-tiktok",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my TikTok Ads. I'm promoting an online course ($197) targeting women 25-40 interested in side hustles. Spending $1,500/month. CPM is $18, CTR is 0.8%, but conversion rate on landing page is 1.2%.",
+      "expected_output": "Should evaluate creative quality (TikTok requires native-feel UGC-style videos, not polished ads), audience targeting, and pixel setup. Should flag 0.8% CTR as below benchmark (TikTok average is 1-3% for good creative). Should flag 1.2% landing page conversion as potentially low for a $197 offer — should recommend landing page review. Should assess whether Smart+ campaigns are appropriate for this budget. Should check TikTok Pixel and events setup.",
+      "assertions": [
+        "Flags 0.8% CTR as below benchmark",
+        "References TikTok CTR benchmarks (1-3% for strong creative)",
+        "Flags 1.2% landing page conversion as worth investigating",
+        "Assesses creative style (native vs polished)",
+        "Checks TikTok Pixel and conversion events",
+        "Evaluates audience targeting for women 25-40 side hustle interest",
+        "Provides specific remediation recommendations"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "What makes a good TikTok ad creative? My current ads look too 'advertisey' and get poor results.",
+      "expected_output": "Should explain TikTok creative principles: native-first (looks like organic TikTok content), hook in first 2-3 seconds, vertical 9:16 format, text overlays and captions, trending audio (or original sound), UGC and creator-style over studio production. Should explain why polished ads fail on TikTok (users skip anything that looks like an ad). Should provide a 3-second hook formula. Should recommend testing UGC creators if brand doesn't have native content skills.",
+      "assertions": [
+        "Explains native-first principle (looks like organic content)",
+        "States hook must be in first 2-3 seconds",
+        "Recommends vertical 9:16 format",
+        "Recommends text overlays and captions",
+        "Addresses audio strategy (trending or original)",
+        "Explains why polished studio ads fail on TikTok",
+        "Recommends UGC creator testing"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Should I use TikTok Smart+ campaigns or manual campaigns?",
+      "expected_output": "Should explain Smart+ as TikTok's automated campaign type (similar to Meta Advantage+ or Google PMax). Should recommend Smart+ for accounts with sufficient conversion data (at least 30-50 conversions/month). For new accounts or low-spend, recommend manual campaigns to maintain control and gather data first. Should explain that Smart+ works best with creative variety (at least 5-10 assets). Should give clear recommendation with conditions.",
+      "assertions": [
+        "Explains what Smart+ campaigns are",
+        "References conversion data threshold (30-50/month)",
+        "Recommends manual first for new/low-data accounts",
+        "Recommends Smart+ once conversion data is sufficient",
+        "Notes Smart+ requires creative variety (5-10+ assets)",
+        "Gives clear conditional recommendation"
+      ],
+      "files": []
+    }
+  ]
+}

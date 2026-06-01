@@ -1,0 +1,49 @@
+{
+  "skill_name": "ads-budget",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "I have $5,000/month for paid ads. I want to generate leads for my B2B AI consulting business. Average deal is $8,000. How should I allocate this budget across platforms?",
+      "expected_output": "Should recommend B2B-appropriate allocation: LinkedIn as primary ($2,500-$3,000 — highest intent for B2B), Google Search as secondary ($1,500-$2,000 — captures active searchers), hold Meta in reserve or test small. Should calculate expected CPL and lead volume at this spend. Should explain the deal math: $8K deal, if close rate is 20%, max CPL = $1,600. Should recommend testing budget before scaling. Should not recommend TikTok for B2B consulting at this spend level.",
+      "assertions": [
+        "Recommends LinkedIn as primary B2B channel",
+        "Recommends Google Search as secondary",
+        "Provides specific dollar allocations per platform",
+        "Calculates deal math (deal size * close rate = max CPL)",
+        "Provides expected CPL and lead volume estimates",
+        "Recommends test-and-scale approach",
+        "Does not recommend inappropriate channels for B2B consulting"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "My Google Ads campaign is spending $150/day but only getting 2 conversions per week. Should I increase the budget or pause it?",
+      "expected_output": "Should not recommend increasing budget without diagnosing the conversion problem first. 2 conversions/week = ~8/month, which is below Smart Bidding threshold. Should diagnose: is conversion tracking firing correctly? Is landing page converting? Are search terms relevant? Should recommend fixing conversion rate before scaling budget. Increasing budget on a broken funnel wastes money. Should provide a diagnostic checklist.",
+      "assertions": [
+        "Does not recommend increasing budget without diagnosis",
+        "Calculates conversions per month (8/month)",
+        "Notes this is below Smart Bidding optimization threshold",
+        "Prioritizes conversion tracking audit first",
+        "Asks for landing page conversion rate",
+        "Asks for Search Terms Report review",
+        "States principle: fix conversion rate before scaling budget"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "What percentage of revenue should I spend on paid ads?",
+      "expected_output": "Should explain that % of revenue varies significantly by industry, margin, and growth stage. Should provide ranges: e-commerce 10-20% of revenue, SaaS 15-30% of revenue (growth stage), local service 5-15%, info products 30-50% (if funnel is profitable). Should explain the correct framework: work backward from target CAC (CAC = ad spend / customers), then set budget based on acceptable CAC given LTV. Should provide the LTV:CAC ratio framework (3:1 minimum, 5:1 healthy).",
+      "assertions": [
+        "Notes % of revenue varies by industry and stage",
+        "Provides industry-specific ranges",
+        "Explains the CAC-based budget framework",
+        "References LTV:CAC ratio (3:1 minimum)",
+        "Works backward from profitable CAC not arbitrary percentage",
+        "Distinguishes growth stage vs maturity stage spending"
+      ],
+      "files": []
+    }
+  ]
+}

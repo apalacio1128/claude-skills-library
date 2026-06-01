@@ -1,0 +1,49 @@
+{
+  "skill_name": "ads-landing",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Review my landing page for a Google Ads campaign. I'm getting clicks but only a 1.8% conversion rate. The page is for a free consultation offer for a landscaping company in South Florida.",
+      "expected_output": "Should evaluate landing page quality across: message match (does page match ad promise?), above-the-fold clarity (headline, subheadline, CTA visible without scrolling), form friction (how many fields?), trust signals (reviews, photos, license/insurance), page speed, and mobile experience. 1.8% is below benchmark for local service (typically 3-8% for consultation offers). Should produce prioritized fix list. Should flag missing trust signals as high-priority for home service businesses.",
+      "assertions": [
+        "Evaluates message match between ad and landing page",
+        "Checks above-the-fold clarity",
+        "Evaluates form friction (field count)",
+        "Checks for trust signals (reviews, license/insurance)",
+        "Flags 1.8% as below local service benchmark",
+        "References local service benchmark (3-8%)",
+        "Produces prioritized fix list",
+        "Flags mobile experience"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Should my ad traffic go to my homepage or a dedicated landing page?",
+      "expected_output": "Should always recommend dedicated landing page over homepage for paid traffic. Homepage has too many distractions, navigation links, and competing CTAs. A landing page should: match the exact ad message, have one CTA, remove navigation, focus on a single conversion goal. Should explain message match importance (ad says 'free consultation' → page headline must say 'free consultation'). Should provide guidance on what makes an effective landing page vs homepage.",
+      "assertions": [
+        "Strongly recommends dedicated landing page over homepage",
+        "Explains homepage has competing CTAs and navigation distractions",
+        "Explains message match principle",
+        "Notes landing page should remove navigation",
+        "States single CTA principle",
+        "Provides criteria for effective landing page"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "My landing page form has 12 fields. Is that too many?",
+      "expected_output": "Should confirm 12 fields is too many for cold ad traffic. Research shows each additional form field reduces conversion rate by 10-15%. Should recommend reducing to 3-5 fields for cold traffic. Should explain the qualification tradeoff: more fields = fewer but better-qualified leads. Should provide a framework for deciding which fields are essential vs optional. Should recommend progressive disclosure (collect more info after initial conversion).",
+      "assertions": [
+        "Confirms 12 fields is too many",
+        "References conversion rate impact per additional field",
+        "Recommends 3-5 fields for cold ad traffic",
+        "Explains quality vs quantity tradeoff",
+        "Provides framework for essential vs optional fields",
+        "Recommends progressive disclosure strategy"
+      ],
+      "files": []
+    }
+  ]
+}

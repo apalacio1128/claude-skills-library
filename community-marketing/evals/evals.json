@@ -1,0 +1,34 @@
+{
+  "skill_name": "community-marketing",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "How should I use Facebook Groups to generate leads for my AI automation consulting business without getting banned for spamming?",
+      "expected_output": "Should provide ethical community marketing strategy: value-first approach (answer questions, share insights before ever mentioning services), soft CTA in bio/profile not in posts, share genuine expertise to build reputation, use problems mentioned in groups as content ideas. Should warn against: posting service offers, direct pitching in comments, dropping links. Should recommend identifying 5-10 groups where target clients (business owners) ask automation/efficiency questions. Should explain the 80/20 rule (80% value, 20% soft promotion).",
+      "assertions": [
+        "Recommends value-first approach before any promotion",
+        "Warns against direct pitching or link dropping",
+        "Recommends answering questions to build reputation",
+        "Recommends profile/bio optimization as soft CTA",
+        "Identifies specific group types for target audience",
+        "Explains 80/20 value to promotion ratio",
+        "Provides sustainable long-term strategy"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Should I build my own community or participate in existing ones? I'm just starting out.",
+      "expected_output": "Should recommend participating in existing communities first when just starting out. Building a community requires audience + content engine + moderation — very resource-intensive. Participating in existing ones gives immediate access to target audience with zero build cost. Should recommend building own community only after: established content brand, 1,000+ existing followers, clear unique angle that doesn't duplicate existing communities. Should provide a progression plan.",
+      "assertions": [
+        "Recommends existing communities first for early stage",
+        "Explains resource requirements for building own community",
+        "Notes immediate access to target audience in existing groups",
+        "Gives conditions for when to build own community (1K+ followers)",
+        "Provides a progression plan (participate → contribute → build)",
+        "Practical and realistic about timeline"
+      ],
+      "files": []
+    }
+  ]
+}

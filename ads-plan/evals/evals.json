@@ -1,0 +1,50 @@
+{
+  "skill_name": "ads-plan",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Create a paid ads plan for my SaaS product. It's a project management tool for remote teams. $10K/month budget. We're pre-revenue and just launched.",
+      "expected_output": "Should apply SaaS industry templates. Pre-revenue = no conversion data, so should recommend starting with low-funnel intent capture (Google Search for 'project management software for remote teams') before brand awareness. Should produce a phased plan: Month 1-2 (test and learn, small budget per platform), Month 3+ (scale winners). Should include KPIs, conversion tracking setup requirements, and landing page recommendations. Should warn against spreading $10K across too many platforms at launch.",
+      "assertions": [
+        "Applies SaaS industry benchmarks",
+        "Recognizes pre-revenue as a data-scarce scenario",
+        "Recommends starting with low-funnel intent capture",
+        "Produces a phased plan (test → learn → scale)",
+        "Includes KPIs with specific targets",
+        "Includes conversion tracking setup requirements",
+        "Warns against spreading budget too thin at launch",
+        "Recommends landing page requirements"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Build an ad plan for a local home services business (HVAC company) targeting homeowners in Phoenix, AZ. $3K/month budget.",
+      "expected_output": "Should apply local service industry templates. Should recommend Google Ads Local Search as primary (highest intent: 'AC repair Phoenix', 'HVAC installation near me'). Should recommend Google LSA (Local Services Ads) if eligible — often cheaper CPL than standard search. Should include call tracking setup. Should note seasonal patterns (peak in summer for HVAC in Phoenix). Should allocate majority of budget to Google (80%+) with small Meta retargeting test. Should include negative keyword strategy for local targeting.",
+      "assertions": [
+        "Recommends Google Local Search as primary",
+        "Mentions Google Local Services Ads (LSA)",
+        "Includes call tracking setup",
+        "Notes seasonal patterns (Phoenix summer peak for HVAC)",
+        "Allocates 80%+ to Google for local service intent",
+        "Includes negative keyword strategy",
+        "Geographic targeting guidance for Phoenix area"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "What's the difference between a demand capture plan and a demand generation plan?",
+      "expected_output": "Should clearly explain: demand capture = capturing existing demand (people already searching for your solution — Google Search, Google LSA); demand generation = creating demand for people who don't know they need you yet (Meta, TikTok, LinkedIn, YouTube). Should explain when to use each: early stage or low awareness category = need demand gen; established category with clear search intent = demand capture first. Should recommend most businesses start with demand capture then add demand gen as they scale.",
+      "assertions": [
+        "Clearly defines demand capture (existing intent, search channels)",
+        "Clearly defines demand generation (create awareness, social channels)",
+        "Gives examples of each channel type",
+        "Recommends demand capture first for most businesses",
+        "Explains when demand gen is appropriate",
+        "Ties recommendation to search volume and category awareness"
+      ],
+      "files": []
+    }
+  ]
+}

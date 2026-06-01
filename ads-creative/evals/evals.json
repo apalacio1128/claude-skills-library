@@ -1,0 +1,50 @@
+{
+  "skill_name": "ads-creative",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my ad creatives. I'm running the same 2 Facebook ad images for 6 weeks. CTR has dropped from 2.1% to 0.7% over the last 3 weeks.",
+      "expected_output": "Should diagnose this as classic creative fatigue. CTR drop >20% over 14 days = FAIL per creative fatigue criteria. 2 creatives is insufficient (Meta recommends 5+ per ad set). Should evaluate creative diversity (need image, video, carousel, collection formats). Should recommend immediate creative refresh. Should provide a creative rotation framework: 5+ creatives per ad set, new assets every 2-4 weeks for high-spend. Should explain frequency check (if frequency >3 for prospecting, fatigue is confirmed).",
+      "assertions": [
+        "Diagnoses creative fatigue from CTR drop data",
+        "Notes 2 creatives is insufficient (5+ recommended)",
+        "Flags 6 weeks without refresh as too long",
+        "Recommends immediate creative refresh",
+        "Recommends creative diversity (multiple formats)",
+        "Provides creative rotation framework (5+ assets, 2-4 week cadence)",
+        "Recommends checking frequency alongside CTR"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "What makes a high-performing ad creative for a service business?",
+      "expected_output": "Should explain service business creative principles: show the result/transformation not the service itself, use real customer photos/testimonials over stock, before/after format works well, face-forward human images outperform product-only images. Should cover platform differences: Meta = video and UGC perform best, Google Display = clear headline + simple visual, LinkedIn = professional and data-forward. Should include specific creative elements: headline, visual hook, social proof, CTA. Should recommend testing 3+ creative concepts.",
+      "assertions": [
+        "Recommends showing result/transformation not the service",
+        "Recommends real customer content over stock",
+        "Mentions before/after format",
+        "Notes face-forward human images outperform",
+        "Covers platform-specific creative differences",
+        "Includes all creative elements (headline, visual, social proof, CTA)",
+        "Recommends testing 3+ creative concepts"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Write ad copy for a Google Responsive Search Ad (RSA) for a lawn care company. Target: residential homeowners in Broward County, FL.",
+      "expected_output": "Should produce RSA-formatted copy: 15 headlines (30 chars max each), 4 descriptions (90 chars max each). Headlines should cover: location (Broward County), service (lawn care/mowing/landscaping), differentiators (licensed, insured, free quote), social proof (5-star, years in business), urgency (book today, same-week). Descriptions should be benefit-led. Should note Google pins top 3 headlines so strongest must work in any combination. Should provide at least 12 headlines and 3 descriptions.",
+      "assertions": [
+        "Produces 12-15 headlines within 30 char limit each",
+        "Produces 3-4 descriptions within 90 char limit each",
+        "Headlines include location (Broward County)",
+        "Headlines include service terms",
+        "Headlines include differentiators and social proof",
+        "Notes headlines must work in any combination",
+        "Descriptions are benefit-led"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "skill_name": "ads-linkedin",
+  "evals": [
+    {
+      "id": "test_1",
+      "prompt": "Audit my LinkedIn Ads. I'm targeting VP of Operations at 200-1000 person companies in the US. Selling AI automation consulting at $5K-$20K per project. Spending $3K/month. CPL is $280, no Lead Gen Forms yet.",
+      "expected_output": "Should evaluate LinkedIn-specific metrics. $280 CPL for $5K-$20K deals is potentially acceptable (LTV ratio), but should benchmark against LinkedIn B2B norms ($100-$300 CPL for enterprise). Should strongly recommend LinkedIn Lead Gen Forms — they typically cut CPL by 30-50% vs landing page forms. Should evaluate audience targeting (VP of Operations + company size is good). Should assess ad format mix (Single Image, Video, Message Ads). Should check conversion tracking setup.",
+      "assertions": [
+        "Evaluates $280 CPL in context of deal size ($5K-$20K)",
+        "Benchmarks against LinkedIn B2B CPL norms",
+        "Strongly recommends Lead Gen Forms",
+        "References 30-50% CPL reduction from Lead Gen Forms",
+        "Evaluates audience targeting quality",
+        "Assesses ad format mix",
+        "Checks conversion tracking setup"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_2",
+      "prompt": "Write a LinkedIn Sponsored Content ad for my AI consulting business. Target: COOs and Operations Directors at manufacturing companies.",
+      "expected_output": "Should produce LinkedIn ad copy that feels peer-to-peer not vendor-to-buyer. Should apply LinkedIn copy rules: headline under 150 chars, introductory text under 150 chars for preview, benefit-led not feature-led. Should speak to manufacturing operations pain points (production bottlenecks, manual reporting, compliance tracking). CTA should be low-friction for cold audience (Download Guide, See Case Study — not 'Book a Demo'). Should provide 2-3 variations.",
+      "assertions": [
+        "Headline under 150 characters",
+        "Introductory text under 150 characters for feed preview",
+        "Addresses manufacturing operations pain points specifically",
+        "Peer-to-peer tone not vendor pitch",
+        "Low-friction CTA for cold LinkedIn audience",
+        "Provides 2-3 variations",
+        "Benefit-led not feature-led"
+      ],
+      "files": []
+    },
+    {
+      "id": "test_3",
+      "prompt": "Is LinkedIn Ads worth it for a $2K/month budget?",
+      "expected_output": "Should give an honest assessment. $2K/month on LinkedIn is tight — LinkedIn's minimum effective budget is typically $3K-$5K/month due to high CPCs ($5-$15+). At $2K/month, the account won't generate enough data for algorithm optimization. Should recommend: only proceed if ACV is $10K+ (LTV justifies high CPL), consider lower-cost alternatives first (cold email, organic LinkedIn), or increase to $3K minimum. Should not just say 'yes LinkedIn is great' without this context.",
+      "assertions": [
+        "Notes $2K/month is below LinkedIn's effective threshold",
+        "References LinkedIn CPC range ($5-$15+)",
+        "Notes insufficient data for algorithm optimization at $2K",
+        "Recommends only if ACV is $10K+",
+        "Suggests cold email or organic LinkedIn as alternatives",
+        "Recommends $3K-$5K as minimum effective budget",
+        "Gives honest assessment not generic 'LinkedIn is great'"
+      ],
+      "files": []
+    }
+  ]
+}
